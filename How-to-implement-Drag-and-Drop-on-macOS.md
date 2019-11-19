@@ -24,4 +24,6 @@ When you drag something with your mouse, e.g., a file, the following happens:
 
 That’s pretty much the gist of it. It’s a pretty simple concept!
 
-First up is creating a dragging destination for receiving images from Finder or any other app.
+## Creating a Dragging Destination
+
+![A dragging session from the point of view of a dragging destination.](https://koenig-media.raywenderlich.com/uploads/2016/06/dragging-session.png)
