@@ -1,3 +1,5 @@
+https://www.raywenderlich.com/1016-drag-and-drop-tutorial-for-macos
+
 This drag and drop tutorial for macOS covered the basics of the Cocoa drag and drop mechanism, including:
 
 * Creating a dragging destination and accepting several different types of data
