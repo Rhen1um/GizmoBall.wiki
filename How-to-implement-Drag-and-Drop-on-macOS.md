@@ -13,3 +13,5 @@ Drag and drop involves a source and a destination.
 You drag an item from a source, which needs to implement the `NSDraggingSource` protocol. Then you drop it into a destination, which must implement the `NSDraggingDestination protocol` in order to accept or reject the items received. `NSPasteboard` is the class that facilitates the exchange of data.
 
 The whole process is known as a dragging session:
+
+![](https://koenig-media.raywenderlich.com/uploads/2016/07/dragging-session-macro2.png)
