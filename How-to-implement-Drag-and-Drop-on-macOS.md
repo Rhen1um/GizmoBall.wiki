@@ -15,3 +15,13 @@ You drag an item from a source, which needs to implement the `NSDraggingSource` 
 The whole process is known as a dragging session:
 
 ![](https://koenig-media.raywenderlich.com/uploads/2016/07/dragging-session-macro2.png)
+
+When you drag something with your mouse, e.g., a file, the following happens:
+* A dragging session kicks off when you initiate a drag.
+* Some data bits — often an image and URL — are chosen to represent the information placed on the dragging pasteboard.
+* You drop that image on a destination, which chooses to reject or accept it and take some action — for instance, move the file to a new folder.
+* The dragging session concludes.
+
+That’s pretty much the gist of it. It’s a pretty simple concept!
+
+First up is creating a dragging destination for receiving images from Finder or any other app.
