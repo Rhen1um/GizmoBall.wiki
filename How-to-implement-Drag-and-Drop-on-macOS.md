@@ -39,6 +39,8 @@ There are a few steps involved in creating the destination:
 2. When a dragging image(or anything else) <u>enters the view</u>, you need to implement logic to allow the view to **decide whether to use the data** as well as let the dragging session know its decision.
 3. When the dragging image(or anything else) <u>lands on the view</u>, you use data from the **dragging pasteboard** to show it on your view(or give other responses).
 
+### Declare the types that we should receive
+
 ```swift
 var nonURLTypes: Set<NSPasteboard.PasteboardType>  { return [(kUTTypeTIFF as NSPasteboard.PasteboardType), NSPasteboard.PasteboardType.init(SparkleDrag.type)] }
 
