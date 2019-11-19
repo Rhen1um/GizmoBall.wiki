@@ -49,6 +49,6 @@ func setup() {
 }
 ```
 
-​		在这里我们定义了两个集合的类型，集合的类型为 `<NSPasteboard.PasteboardType>`. <u>第一个集合</u> `nonURLTypes` 代表了非 `URL` 的类型，比如 `tiff` 类型和我们自定义的 `SparkleDrag.type`. 而<u>第二个集合</u> `acceptableTypes` 是第一个集合与 `URL` 集合的并集( 注意，这里的 `URL` 并没有规定类型，这里接受了所有的 `URL`，我们需要之后针对 `URL` 的类型选择性地接受).
+在这里我们定义了两个集合的类型，集合的类型为 `<NSPasteboard.PasteboardType>`. <u>第一个集合</u> `nonURLTypes` 代表了非 `URL` 的类型，比如 `tiff` 类型和我们自定义的 `SparkleDrag.type`. 而<u>第二个集合</u> `acceptableTypes` 是第一个集合与 `URL` 集合的并集( 注意，这里的 `URL` 并没有规定类型，这里接受了所有的 `URL`，我们需要之后针对 `URL` 的类型选择性地接受).
 
-​		最后我们需要 `registerForDraggedTypes(Array(acceptableTypes))` 来注册我们支持的类型.
+最后我们需要 `registerForDraggedTypes(Array(acceptableTypes))` 来注册我们支持的类型.
