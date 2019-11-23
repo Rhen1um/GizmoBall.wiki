@@ -3,7 +3,7 @@
 对于 `MenuItem`，它的事件必须绑定到 `FirstRespoder` 上（Control-Drag）。`FirstResponder` 中自带了许多事件，默认被创建的 `MenuItem` 也都绑定了其中的一些事件，我们只需要重写这些事件即可。`FirstResponder` 中的事件可以由 `ViewController` 来重写，于是我们只需要在 `SplitViewController` 中重写即可（一定要写 `@IBAction`）：
 
 ```swift
-@IBAction func saveMenuItemClicked(_ sender: Any) {
+@IBAction func saveDocument(_ sender: Any) {
   // do something...
 }
 
@@ -140,4 +140,3 @@ ViewController（接收事件）->  SceneView（处理事件）
 由于他们之间本身就是关联关系，无需 `delegate`
 
 问题是，打开文件这件事情，应该在哪里完成？ViewController 还是 SceneView？现在保存文件的具体操作是在 SceneView 完成的，因为它是信息专家。但是打开呢？现在的做法是，ViewController 负责打开文件，读取成 Scene，直接交给 SceneView 展示。
-
